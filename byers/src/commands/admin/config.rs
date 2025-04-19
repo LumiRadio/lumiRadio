@@ -4,7 +4,9 @@ use poise::{
 };
 
 use crate::prelude::*;
-use judeharley::{Cans, ServerChannelConfig, ServerConfig, ServerRoleConfig, Users, sea_orm::Set};
+use judeharley::{
+    sea_orm::Set, prelude::{Cans, ServerChannelConfig, ServerConfig, ServerRoleConfig, Users},
+};
 
 /// Configuration-related commands
 #[poise::command(

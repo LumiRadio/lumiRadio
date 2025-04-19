@@ -1,5 +1,5 @@
 use crate::prelude::*;
-use judeharley::{Users, sea_orm::Set};
+use judeharley::{sea_orm::Set, prelude::Users};
 use poise::{
     CreateReply,
     serenity_prelude::{CreateEmbed, User},

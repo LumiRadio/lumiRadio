@@ -11,10 +11,9 @@ use strum::{EnumIter, IntoEnumIterator};
 use crate::prelude::*;
 use crate::{commands::minigames::Minigame, event_handlers::message::update_activity};
 use judeharley::{
-    Users,
     communication::ByersUnixStream,
-    cooldowns::{UserCooldownKey, is_on_cooldown, set_cooldown},
-    prelude::DiscordTimestamp,
+    cooldowns::{is_on_cooldown, set_cooldown, UserCooldownKey},
+    prelude::{DiscordTimestamp, Users},
 };
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, EnumIter, Hash)]

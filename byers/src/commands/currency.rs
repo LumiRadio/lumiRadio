@@ -4,8 +4,8 @@ use poise::{
 };
 
 use judeharley::{
-    SlcbRank, Users,
     sea_orm::{ActiveModelTrait, DbErr, IntoActiveModel, TransactionTrait},
+    prelude::{SlcbRank, Users},
 };
 
 use crate::{event_handlers::message::update_activity, prelude::*};
