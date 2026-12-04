@@ -551,7 +551,7 @@ checksum = "1628fb46dfa0b37568d12e5edd512553eccf6a22a78e8bde00bb4aed84d5bdbf"
 
 [[package]]
 name = "byers"
-version = "1.4.0"
+version = "1.4.1"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -1411,7 +1411,7 @@ dependencies = [
 
 [[package]]
 name = "frohike"
-version = "1.4.0"
+version = "1.4.1"
 dependencies = [
  "anyhow",
  "clap",
@@ -2216,7 +2216,7 @@ dependencies = [
 
 [[package]]
 name = "judeharley"
-version = "1.4.0"
+version = "1.4.1"
 dependencies = [
  "async-trait",
  "audiotags",
@@ -2276,7 +2276,7 @@ dependencies = [
 
 [[package]]
 name = "langley"
-version = "1.4.0"
+version = "1.4.1"
 dependencies = [
  "axum",
  "fred",
