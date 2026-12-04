@@ -1,4 +1,4 @@
-use judeharley::SlcbRank;
+use judeharley::prelude::SlcbRank;
 use poise::serenity_prelude::{AutocompleteChoice, User};
 
 use crate::prelude::{ApplicationContext, Context, Error};

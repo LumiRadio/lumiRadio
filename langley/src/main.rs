@@ -1,5 +1,4 @@
 use axum::Json;
-use axum::Json;
 use axum::extract::State;
 use axum::http::StatusCode;
 use fred::clients::Pool;
@@ -7,6 +6,7 @@ use fred::prelude::{ClientLike, PubsubInterface};
 
 use judeharley::prelude::*;
 use judeharley::sea_orm::DatabaseConnection;
+use judeharley::prelude::*;
 use serde::{Deserialize, Serialize};
 use tracing::{debug, info};
 

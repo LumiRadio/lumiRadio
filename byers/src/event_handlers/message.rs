@@ -5,7 +5,6 @@ use tracing::info;
 
 use crate::prelude::*;
 use judeharley::{
-    ServerChannelConfig,
     communication::ByersUnixStream,
     prelude::{ServerChannelConfig, Users},
     sea_orm::{ActiveValue, DatabaseConnection, Set},
