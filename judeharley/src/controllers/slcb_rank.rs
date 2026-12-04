@@ -81,8 +81,10 @@ impl Model {
         let rank = Entity::find()
             .filter(Column::HourRequirement.lte(user.watched_time / 3600))
             .filter(
+                // global ranks have neither a channel nor a user attached
                 Column::ChannelId
                     .is_null()
+                    .and(Column::UserId.is_null())
                     .or(Column::ChannelId.is_in(linked_channels))
                     .or(Column::UserId.eq(user.id)),
             )
@@ -110,8 +112,10 @@ impl Model {
         Entity::find()
             .filter(Column::HourRequirement.gt(user.watched_time / 3600))
             .filter(
+                // global ranks have neither a channel nor a user attached
                 Column::ChannelId
                     .is_null()
+                    .and(Column::UserId.is_null())
                     .or(Column::ChannelId.is_in(linked_channels))
                     .or(Column::UserId.eq(user.id)),
             )
