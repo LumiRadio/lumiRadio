@@ -330,6 +330,7 @@ pub async fn search(
         };
 
         song.request(&user, &data.db).await?;
+        set_cooldown(&data.redis_pool, user_cooldown, 90 * 60).await?;
 
         let cooldown_time = chrono::Duration::seconds(5400);
         let over = chrono::Utc::now() + cooldown_time;
@@ -362,8 +363,6 @@ pub async fn search(
     } else {
         ctx.send(reply).await?;
     }
-
-    set_cooldown(&data.redis_pool, user_cooldown, 90 * 60).await?;
 
     Ok(())
 }
